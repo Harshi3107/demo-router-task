@@ -1,0 +1,30 @@
+:root{
+  --primary: #D2042D;       /* cherry red */
+  --primary-dark: #A10220;  /* deeper cherry */
+  --bg: #FAFAFA;            /* soft off-white */
+  --text: #222222;          /* deep charcoal */
+  --muted: #666666;
+  --border: #E0E0E0;
+  --card: #FFFFFF;
+  --shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body{
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a{ color: inherit; text-decoration: none; }
+
+.container{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
